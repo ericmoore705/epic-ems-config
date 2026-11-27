@@ -264,5 +264,12 @@
     "defaultState": "",
     "stripe_account": "",
     "label": "Med Trak"
+  },
+  {
+    "value": "Prince George",
+    "angeltrack": "https://pgt.angeltracksoftware.com",
+    "defaultState": "",
+    "stripe_account": "",
+    "label": "Prince George"
   }
 ]
