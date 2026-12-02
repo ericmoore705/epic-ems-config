@@ -271,5 +271,12 @@
     "defaultState": "",
     "stripe_account": "",
     "label": "Prince George"
+  },
+  {
+    "value": "Trust EMS",
+    "angeltrack": "https://trustems.angeltracksoftware.com",
+    "defaultState": "",
+    "stripe_account": "",
+    "label": "Trust EMS"
   }
 ]
